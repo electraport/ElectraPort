@@ -1,13 +1,6 @@
-# Quentin Kramer | ElectraPort
-
-### Building the systems that build software.
-
-**CTO, Fairmount & Charles Inc.**  
-Software architecture / Engineering intelligence / Human-directed AI
-
-![Systems Architecture](https://img.shields.io/badge/Systems-Architecture-6A9E3A?style=flat-square) ![Engineering Intelligence](https://img.shields.io/badge/Engineering-Intelligence-6A9E3A?style=flat-square) ![Human Directed AI](https://img.shields.io/badge/AI-Human_Directed-6A9E3A?style=flat-square)
-
----
+<p align="center">
+  <img src="./profile-header.svg" alt="Quentin Kramer | ElectraPort — Building the systems that build software. CTO, Fairmount &amp; Charles Inc. Systems architecture, engineering intelligence, human-directed AI." width="960">
+</p>
 
 ## What I build
 
@@ -26,21 +19,17 @@ At Fairmount & Charles, our work brings software architecture, product design, i
 
 ## The compounding engineering loop
 
-```mermaid
-flowchart LR
-    A[Intent] --> B[Architecture & design]
-    B --> C[Human + AI engineering]
-    C --> D[Validation & delivery]
-    D --> E[Evidence & learning]
-    E --> A
-```
+<p align="center">
+  <img src="./engineering-loop.svg" alt="Intent → Architecture and design → Human + AI engineering → Validation and delivery → Evidence and learning → Intent. Each iteration builds on the last." width="960">
+</p>
 
 The objective isn't simply to write more code. It's to make every iteration more informed, more reliable and more productive than the last.
 
 ## A milestone in the journey
 
-**49,861 GitHub contributions in a single rolling year.**  
-*December 15, 2026 profile snapshot.*
+<p align="center">
+  <img src="./contribution-milestone.svg" alt="49,861 GitHub contributions in a single rolling year. December 15, 2026 profile snapshot." width="960">
+</p>
 
 Behind that number is a sustained effort to develop real applications while improving the engineering system that supports them. It's a team achievement as much as a personal milestone, and a reflection of what becomes possible when human judgment and AI-assisted engineering work together.
 
@@ -60,6 +49,5 @@ The question that fascinates me most: **what happens when an engineering organiz
 
 ---
 
-*Build the system. Improve the system that builds it. Repeat.*
-
-[GitHub](https://github.com/electraport) / [X](https://x.com/quentinwkramer)
+<p align="center"><strong>Build the system. Improve the system that builds it. Repeat.</strong></p>
+<p align="center"><a href="https://github.com/electraport">GitHub</a> · <a href="https://x.com/quentinwkramer">X</a></p>
